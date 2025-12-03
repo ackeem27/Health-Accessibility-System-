@@ -1,3 +1,8 @@
+# GROUP MEMBERS: THANDIWE NG'OMA BSC-COM-14-20
+#                PRECIOUS KAPASA BSC-COM-31-21
+#                LASTON MZUMALA  BSC-INF-27-22
+#                ACKEEM LALI     BSC-COM-11-22
+
 # Health Facility Accessibility System
 
 A GIS web application that helps users find the nearest health facility in Malawi and calculates walking travel times using road network analysis. The system also identifies service gaps through heatmap visualization.
@@ -252,3 +257,4 @@ MIT
 ## 👥 Contributors
 
 Built for spatial analysis coursework - Health Facility Accessibility in Malawi
+
