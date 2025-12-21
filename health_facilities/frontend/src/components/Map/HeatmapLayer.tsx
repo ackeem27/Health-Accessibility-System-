@@ -10,7 +10,7 @@ interface HeatmapLayerProps {
 
 export default function HeatmapLayer({ points, show }: HeatmapLayerProps) {
     const map = useMap();
-    const heatLayerRef = useRef<L.HeatLayer | null>(null);
+    const heatLayerRef = useRef<any>(null);
 
     useEffect(() => {
         if (!show) {

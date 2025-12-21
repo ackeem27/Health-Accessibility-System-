@@ -41,7 +41,15 @@ const MOCK_FACILITIES: Facility[] = [
 ];
 
 // Check if we're in production without backend
-const isProductionWithoutBackend = !API_BASE_URL && import.meta.env.PROD;
+const isProductionWithoutBackend = import.meta.env.PROD && !import.meta.env.VITE_API_URL;
+
+// Debug logging
+console.log('Environment:', {
+    PROD: import.meta.env.PROD,
+    VITE_API_URL: import.meta.env.VITE_API_URL,
+    API_BASE_URL,
+    isProductionWithoutBackend
+});
 
 // Type definitions
 export interface Facility {
