@@ -1,0 +1,5 @@
+{
+  "buildCommand": "cd health_facilities/frontend && npm install && npm run build",
+  "outputDirectory": "health_facilities/frontend/dist",
+  "installCommand": "cd health_facilities/frontend && npm install"
+}
