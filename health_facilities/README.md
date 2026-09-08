@@ -1,7 +1,3 @@
-## GROUP MEMBERS: THANDIWE NG'OMA BSC-COM-14-20
-##                PRECIOUS KAPASA BSC-COM-31-21
-##                LASTON MZUMALA  BSC-INF-27-22
-##                ACKEEM LALI     BSC-COM-11-22
 
 # Health Facility Accessibility System
 
